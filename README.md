@@ -482,6 +482,49 @@ Three production customer-survey flows for an e-commerce brand, built entirely w
 
 ---
 
+## Project Updates
+
+This repository has been updated and I created a project as part of my GitHub assignment.
+
+### Changes Made
+- Added a new workflow "AI YouTube Course Generation Agent.
+- Added setup instructions.
+- Updated project information.
+
+## 32. AI YouTube Course Generation Agent
+
+
+An AI-powered course generation agent that automates the learning content creation process.
+
+Users provide YouTube video links, and the agent analyzes the content, identifies important topics, and generates a structured course with lessons and learning resources.
+
+## ✨ Key Features
+
+- **YouTube Video Processing:** Accepts YouTube video links as input.
+- **Content Extraction:** Extracts relevant information and transcripts from videos.
+- **AI-Powered Summarization:** Generates concise summaries of video content.
+- **Topic Identification:** Identifies important concepts and subtopics.
+- **Course Structure Generation:** Organizes content into modules and lessons.
+- **Learning Objectives:** Generates learning objectives for each lesson.
+- **Structured Learning Materials:** Converts unstructured video content into organized educational resources.
+- **Automated Workflow:** Automates the complete course generation process.
+
+## ⚙️ Workflow
+
+1. **User Input:** The user provides one or multiple YouTube video URLs.
+2. **Video Processing:** The system retrieves video information and transcripts.
+3. **Content Analysis:** AI analyzes the extracted content and identifies key concepts.
+4. **Topic Organization:** Related topics are grouped into weeks and lessons.
+5. **Course Generation:** The AI agent generates a structured course.
+6. **Final Output:** The generated course is presented in an organized learning format.
+
+## 🛠️ Technologies Used
+
+- **n8n:** Workflow automation and orchestration.
+- **AI / LLM:** Content analysis, summarization, and course generation.
+- **YouTube:** Educational video source.
+- **YouTube Transcript Extraction:** Video transcript retrieval.
+
 ## Getting Started
 
 To use these workflows:
